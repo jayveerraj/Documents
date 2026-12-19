@@ -1,0 +1,1 @@
+Private viewer for PDF, EPUB and office documents (DOCX, XLSX, PPTX, ODT, ODS, ODP)

@@ -1,0 +1,23 @@
+A simple viewer for PDFs, eBooks and office documents. It only shows files; it never edits them.
+
+<b>Features</b>
+<ul>
+<li>Opens files from the phone with the <b>Open file</b> button, or from other apps with <b>Open with</b> or <b>Share</b></li>
+<li>One <b>Recent</b> list for every type, each file reopening where you left off</li>
+<li>Light, Paper, Sepia and Dark themes for every viewer, and tap the page to read full screen</li>
+<li><b>PDF</b>: pinch and double-tap zoom, go to page, text search and password-protected PDFs (Android 15, or Android 12 to 14 with a recent Google Play system update)</li>
+<li><b>EPUB</b> books without DRM: table of contents, previous and next chapter, text size and line spacing</li>
+<li><b>DOCX</b> and <b>ODT</b> documents, <b>XLSX</b> and <b>ODS</b> spreadsheets (one sheet at a time, with number formats and saved formula results) and <b>PPTX</b> and <b>ODP</b> presentations, with text size</li>
+<li>The type is detected from what is inside the file, not from its name</li>
+</ul>
+
+<b>Privacy</b>
+No ads, no analytics, no tracking and no logging.
+<ul>
+<li>The app has <b>no internet permission</b>, so it can't send anything anywhere.</li>
+<li>PDFs are drawn by Android's built-in PDF renderer. Books and documents are shown in Android's built-in WebView with JavaScript, file access and Safe Browsing turned off.</li>
+<li>No third-party PDF, EPUB or office library is used.</li>
+<li>The app only reads the files you open. It doesn't ask for storage permission.</li>
+<li>The recent files list, positions and settings are stored only in the app's own storage, and Android backup is turned off.</li>
+<li>Only content:// links are accepted from other apps, never direct file paths.</li>
+</ul>

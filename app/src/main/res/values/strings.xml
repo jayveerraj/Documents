@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Documents</string>
+
+    <!-- Home screen -->
+    <string name="open_file">Open file</string>
+    <string name="empty_title">No file open</string>
+    <string name="empty_text">Open a PDF, an EPUB book or an office document from your phone, or use \"Open with\" in your file manager.</string>
+    <string name="recent">Recent</string>
+    <string name="continue_reading">Continue reading</string>
+    <string name="remove">Remove</string>
+    <string name="clear_recent">Clear recent files</string>
+    <string name="more">More</string>
+    <string name="kind_pdf">PDF</string>
+    <string name="kind_book">Book</string>
+    <string name="kind_document">Document</string>
+    <string name="kind_spreadsheet">Spreadsheet</string>
+    <string name="kind_presentation">Presentation</string>
+    <string name="recent_page">%1$s · Page %2$d</string>
+    <string name="recent_position">%1$s · %2$d%%</string>
+    <string name="recent_sheet">%1$s · Sheet %2$d</string>
+    <string name="pdf_badge" translatable="false">PDF</string>
+
+    <!-- Viewers -->
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="go">Go</string>
+    <string name="cancel">Cancel</string>
+    <string name="open">Open</string>
+    <string name="theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_paper">Paper</string>
+    <string name="theme_sepia">Sepia</string>
+    <string name="theme_dark">Dark</string>
+    <string name="smaller_text">Smaller text</string>
+    <string name="larger_text">Larger text</string>
+    <string name="percent">%1$d%%</string>
+
+    <!-- PDF -->
+    <string name="page_n">Page %1$d</string>
+    <string name="go_to_page">Go to page</string>
+    <string name="page_number_hint">Page (1–%1$d)</string>
+    <string name="fit_width">Fit width</string>
+    <string name="page_counter">%1$d / %2$d</string>
+    <string name="search">Search</string>
+    <string name="search_hint">Search in PDF</string>
+    <string name="search_count">%1$d / %2$d</string>
+    <string name="search_none">No matches</string>
+    <string name="previous_match">Previous match</string>
+    <string name="next_match">Next match</string>
+    <string name="close_search">Close search</string>
+    <string name="password_title">Password</string>
+    <string name="password_text">This PDF is protected with a password.</string>
+    <string name="password_wrong">Wrong password. Try again.</string>
+    <string name="password_hint">Password</string>
+
+    <!-- Books -->
+    <string name="chapter_n">Chapter %1$d</string>
+    <string name="contents">Contents</string>
+    <string name="previous_chapter">Previous chapter</string>
+    <string name="next_chapter">Next chapter</string>
+    <string name="chapter_counter">%1$d / %2$d</string>
+    <string name="line_spacing">Line spacing</string>
+    <string name="spacing_compact">Compact</string>
+    <string name="spacing_normal">Normal</string>
+    <string name="spacing_wide">Wide</string>
+
+    <!-- Office documents -->
+    <string name="sheet_n">Sheet %1$d</string>
+    <string name="slide_counter">Slide %1$d / %2$d</string>
+    <string name="go_to_slide">Go to slide</string>
+    <string name="slide_range">Slide (1–%1$d)</string>
+
+    <!-- Errors -->
+    <string name="error_not_found">The file can\'t be found. It may have been moved or deleted.</string>
+    <string name="error_damaged">This file can\'t be opened. It may be damaged.</string>
+    <string name="error_unsupported">This file type isn\'t supported. Documents opens PDF, EPUB, DOCX, XLSX, PPTX, ODT, ODS and ODP files.</string>
+    <string name="error_password">This PDF is password protected, and this Android version can\'t open protected PDFs.</string>
+    <string name="error_drm">This book is protected with DRM and can\'t be opened.</string>
+    <string name="error_old_or_protected">This file is an old Office format or password protected and can\'t be opened.</string>
+    <string name="error_too_large">This file is too large to show on this phone.</string>
+</resources>
